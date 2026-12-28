@@ -1,23 +1,23 @@
 {
   "city": "慢城",
-  "current_date": "2026-12-27",
-  "current_day": 2,
+  "current_date": "2026-12-28",
+  "current_day": 3,
   "founded": "2026-12-26",
   "residents": {
     "林澈": {
-      "applications_sent": 111,
+      "applications_sent": 114,
       "income": "答疑兼职，不稳定",
-      "mood": "跟妈妈报喜不报忧，夜里安静",
-      "savings_cny": 17908,
+      "mood": "耳机坏了一边，选调公告又收藏了一条",
+      "savings_cny": 17834,
       "status": "待业求职"
     },
     "沈砚": {
-      "applications_sent": 63,
+      "applications_sent": 66,
       "income": "漏洞赏金与培训兼职",
-      "mood": "收到一个回复，谨慎中；装没看见信箱",
-      "savings_cny": 35898,
+      "mood": "赏金到账八百八，问薪资的那家没下文",
+      "savings_cny": 36698,
       "status": "待业求职"
     }
   },
-  "weather": "晴，霾（AQI 251），晚间-3°C"
+  "weather": "晴，霾（AQI 323），晚间-2°C 体感-6°C"
 }
