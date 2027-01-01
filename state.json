@@ -1,23 +1,23 @@
 {
   "city": "慢城",
-  "current_date": "2026-12-31",
-  "current_day": 6,
+  "current_date": "2027-01-01",
+  "current_day": 7,
   "founded": "2026-12-26",
   "residents": {
     "林澈": {
-      "applications_sent": 120,
+      "applications_sent": 121,
       "income": "答疑兼职，不稳定",
-      "mood": "项目说明发了，简历停在120份，屋里煮饺子跨年",
-      "savings_cny": 17775,
+      "mood": "房租扣了，升旗睡过了，科幻展先收藏",
+      "savings_cny": 15121,
       "status": "待业求职"
     },
     "沈砚": {
-      "applications_sent": 71,
+      "applications_sent": 72,
       "income": "漏洞赏金与培训兼职",
-      "mood": "速冻饺子跨年，明天扣房租",
-      "savings_cny": 37023,
+      "mood": "房租扣了，验过短信才认，新年第一天没出门",
+      "savings_cny": 34552,
       "status": "待业求职"
     }
   },
-  "weather": "晴，霾散（AQI 78），夜间约-12°C，偏北风"
+  "weather": "晴间多云，AQI 262，夜间-1°C体感-6°C，西北风"
 }
